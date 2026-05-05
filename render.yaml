@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: chroma-service
+    env: docker
+    plan: free
+    ports:
+      - 8000
